@@ -1,0 +1,7 @@
+{
+  "Metric_Trend_Accuracy": "100%",
+  "Classification_Accuracy": "100%",
+  "Anomaly_Detection": "SUCCESS",
+  "Write_Throughput": "264125 ev/s",
+  "Read_Latency_Avg": "0.0002 ms"
+}

@@ -1,0 +1,18 @@
+{
+    "mcpServers": {
+        "kafkaiq": {
+            "command": "uv",
+            "args": [
+                "run",
+                "--with",
+                "fastmcp",
+                "--with",
+                "kafka-python",
+                "c:\\Users\\ayush\\KafkaIQ\\mcp_server.py"
+            ],
+            "env": {
+                "PYTHONUTF8": "1"
+            }
+        }
+    }
+}

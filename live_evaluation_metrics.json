@@ -1,0 +1,7 @@
+{
+  "Core_ListTopics_Latency_ms": 3.034830093383789,
+  "Core_DescribeTopic_Latency_ms": 2.5157928466796875,
+  "Temporal_HealthCheck_Avg_Latency_ms": 274.09558296203613,
+  "Temporal_Query_Latency_ms": 0.0,
+  "Temporal_Events_Stored": 20
+}
